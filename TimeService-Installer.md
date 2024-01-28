@@ -7,6 +7,7 @@ The gRPC TimeService Installer provides a seamless and efficient way to deploy a
 Before proceeding with the installation, make sure you have the following prerequisites:
 
 .NET SDK installed on the target machine.
+WixToolset v3
 Permissions to run and install services on the machine.
 
 # Installation Steps
