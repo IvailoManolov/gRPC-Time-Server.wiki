@@ -50,4 +50,20 @@ For querying the time database, this method retrieves time logs from the file. I
 ## Conclusion
 The gRPC TimeService offers a secure and efficient means of managing time-related information. By combining gRPC's capabilities with HTTPS enforcement and a file-based database system, this service is well-equipped to meet the demands of secure applications.
 
+# Note
+The server is allowing for a custom certificate.
 
+....
+`// Get the path to the desktop
+    string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+
+    // Combine the desktop path with the file name
+    string filePath = Path.Combine(desktopPath, file);
+
+    if (File.Exists(filePath))
+    {
+        // Load the certificate
+        var cert = new X509Certificate2(filePath, password);`
+...
+
+This will check if you have a file under the desktop and it will load the certificate.
