@@ -12,6 +12,8 @@ Permissions to run and install services on the machine.
 
 # Installation Steps
 ## Step 1: Build the installer / Download the Installer
+
+Link for download - https://drive.google.com/file/d/1GNUnvHk7xsVh7C_C3l5RG5fz5QS2h3WB/view?usp=drive_link
 Begin by downloading the gRPC TimeService Installer executable from the provided source. The installer simplifies the deployment process, automating the necessary steps for you.
 
 ## Step 2: Run the Installer
